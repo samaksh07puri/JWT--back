@@ -1,0 +1,15 @@
+// prisma/schema.prisma
+
+model Register {
+  id    Int     @id @default(autoincrement())
+  name  String
+  email String  @unique
+}
+
+model Details {
+  id    Int     @id @default(autoincrement())
+  name  String
+  email String
+  age   Int
+
+}
